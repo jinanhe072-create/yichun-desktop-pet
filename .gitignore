@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+audio/*.wav
+audio/*.m4a
+audio/*.mp3
+!audio/README.md
